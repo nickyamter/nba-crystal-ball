@@ -211,21 +211,26 @@
         "pulls": 1,
         "objects": 11,
         "complete": true
+      },
+      "2026-12-03": {
+        "pulls": 1,
+        "objects": 3,
+        "complete": true
       }
     },
     "tier": "amateur",
     "max": 2500,
-    "used": 153,
-    "remaining": 2347,
-    "checked_at": "2026-12-02T05:56:20-05:00"
+    "used": 156,
+    "remaining": 2344,
+    "checked_at": "2026-12-03T10:05:43-05:00"
   },
   "lines_today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "sgo",
     "ok": true,
-    "events": 11,
-    "pulled": 11,
-    "credits": 11,
+    "events": 3,
+    "pulled": 3,
+    "credits": 3,
     "note": "ok",
     "final": true
   }
