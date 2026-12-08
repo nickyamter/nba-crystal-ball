@@ -226,23 +226,27 @@
         "pulls": 1,
         "objects": 1,
         "complete": false
+      },
+      "2026-12-08": {
+        "pulls": 1,
+        "objects": 2,
+        "complete": true
       }
     },
     "tier": "amateur",
     "max": 2500,
-    "used": 167,
-    "remaining": 2333,
-    "checked_at": "2026-12-07T21:03:55-05:00"
+    "used": 169,
+    "remaining": 2331,
+    "checked_at": "2026-12-08T00:03:44-05:00"
   },
   "lines_today": {
-    "date": "2026-12-07",
-    "events": 0,
-    "allowed": 0,
-    "pulled": 0,
-    "assists_games": 0,
-    "credits": 0,
-    "note": "no games today",
-    "final": true,
-    "source": "oddsapi"
+    "date": "2026-12-08",
+    "source": "sgo",
+    "ok": true,
+    "events": 2,
+    "pulled": 2,
+    "credits": 2,
+    "note": "ok",
+    "final": true
   }
 }
