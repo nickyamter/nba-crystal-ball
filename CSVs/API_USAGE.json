@@ -237,16 +237,15 @@
     "max": 2500,
     "used": 169,
     "remaining": 2331,
-    "checked_at": "2026-12-08T00:03:44-05:00"
+    "checked_at": "2026-12-09T22:06:21-05:00"
   },
   "lines_today": {
-    "date": "2026-12-08",
-    "source": "sgo",
-    "ok": true,
-    "events": 2,
-    "pulled": 2,
-    "credits": 2,
-    "note": "ok",
+    "date": "2026-12-09",
+    "source": "",
+    "events": 0,
+    "pulled": 0,
+    "credits": 0,
+    "note": "no games today",
     "final": true
   }
 }
