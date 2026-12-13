@@ -223,16 +223,16 @@
         "complete": true
       },
       "2026-12-13": {
-        "pulls": 1,
-        "objects": 6,
+        "pulls": 2,
+        "objects": 12,
         "complete": false
       }
     },
     "tier": "amateur",
     "max": 2500,
-    "used": 14,
-    "remaining": 2486,
-    "checked_at": "2026-12-13T00:39:33-05:00"
+    "used": 20,
+    "remaining": 2480,
+    "checked_at": "2026-12-13T01:26:57-05:00"
   },
   "lines_today": {
     "date": "2026-12-13",
