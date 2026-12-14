@@ -2,9 +2,9 @@
   "odds": {
     "months": {},
     "remaining": 500,
-    "checked_at": "2026-12-07T21:03:56-05:00",
+    "checked_at": "2026-12-13T22:47:50-05:00",
     "today": {
-      "date": "2026-12-07",
+      "date": "2026-12-13",
       "events": 0,
       "allowed": 0,
       "pulled": 0,
@@ -223,25 +223,26 @@
         "complete": true
       },
       "2026-12-13": {
-        "pulls": 2,
-        "objects": 12,
+        "pulls": 3,
+        "objects": 13,
         "complete": false
       }
     },
     "tier": "amateur",
     "max": 2500,
-    "used": 20,
-    "remaining": 2480,
-    "checked_at": "2026-12-13T01:26:57-05:00"
+    "used": 21,
+    "remaining": 2479,
+    "checked_at": "2026-12-13T22:47:50-05:00"
   },
   "lines_today": {
     "date": "2026-12-13",
-    "source": "sgo",
-    "ok": true,
-    "events": 6,
-    "pulled": 5,
-    "credits": 6,
-    "note": "some games have no lines yet",
-    "final": false
+    "events": 0,
+    "allowed": 0,
+    "pulled": 0,
+    "assists_games": 0,
+    "credits": 0,
+    "note": "no games today",
+    "final": true,
+    "source": "oddsapi"
   }
 }
