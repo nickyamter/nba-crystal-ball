@@ -223,24 +223,24 @@
         "complete": false
       },
       "2026-12-14": {
-        "pulls": 1,
-        "objects": 8,
+        "pulls": 2,
+        "objects": 19,
         "complete": false
       }
     },
     "tier": "amateur",
     "max": 2500,
-    "used": 29,
-    "remaining": 2471,
-    "checked_at": "2026-12-14T00:08:36-05:00"
+    "used": 40,
+    "remaining": 2460,
+    "checked_at": "2026-12-14T01:27:42-05:00"
   },
   "lines_today": {
     "date": "2026-12-14",
     "source": "sgo",
     "ok": true,
-    "events": 8,
-    "pulled": 4,
-    "credits": 8,
+    "events": 11,
+    "pulled": 7,
+    "credits": 11,
     "note": "some games have no lines yet",
     "final": false
   }
