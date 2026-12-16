@@ -5,9 +5,9 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 3442,DeAndre Jordan,NOP,2026-11-30,5,5,COACH'S DECISION,False,True
 3448,Brook Lopez,LAC,2026-12-13,0,0,,False,False
 3975,Stephen Curry,GSW,2026-12-14,0,0,,False,False
-3978,DeMar DeRozan,DEN,2026-12-12,0,0,,False,False
+3978,DeMar DeRozan,DEN,2026-12-15,0,0,,False,False
 3992,James Harden,CLE,2026-12-15,0,0,,False,False
-3995,Jrue Holiday,POR,2026-12-03,3,3,COACH'S DECISION,False,True
+3995,Jrue Holiday,POR,2026-12-03,4,4,COACH'S DECISION,False,True
 4251,Paul George,BOS,2026-12-14,0,0,,False,False
 6440,Tobias Harris,SAS,2026-12-15,0,0,,False,False
 6442,Kyrie Irving,DAL,2026-12-10,1,1,,False,False
@@ -15,7 +15,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 6475,Klay Thompson,MIA,2026-12-14,0,0,,False,False
 6583,Anthony Davis,WAS,2026-12-14,0,0,,False,False
 6589,Draymond Green,GSW,2026-12-14,0,0,,False,False
-6606,Damian Lillard,POR,2026-11-25,7,7,COACH'S DECISION,False,True
+6606,Damian Lillard,POR,2026-11-25,8,8,COACH'S DECISION,False,True
 2490149,CJ McCollum,ATL,2026-11-15,11,11,,False,False
 2581018,Kentavious Caldwell-Pope,PHI,2026-12-14,0,0,,False,False
 2583632,Royce O'Neale,CHA,2026-11-28,6,6,COACH'S DECISION,False,True
@@ -35,13 +35,13 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 3059318,Joel Embiid,PHI,2026-12-14,0,0,,False,False
 3059319,Andrew Wiggins,MIA,2026-12-14,0,0,,False,False
 3062679,Josh Hart,NYK,2026-12-14,0,0,,False,False
-3064290,Aaron Gordon,DEN,2026-12-12,0,0,,False,False
+3064290,Aaron Gordon,DEN,2026-12-15,0,0,,False,False
 3064440,Zach LaVine,SAC,2026-12-13,0,0,,False,False
 3064482,Bobby Portis,MIA,2026-12-14,0,0,,False,False
 3064514,Julius Randle,BKN,2026-12-14,0,0,,False,False
 3078576,Derrick White,BOS,2026-12-14,0,0,,False,False
 3102530,Jusuf Nurkic,UTA,2026-12-14,0,0,,False,False
-3112335,Nikola Jokic,DEN,2026-12-12,0,0,,False,False
+3112335,Nikola Jokic,DEN,2026-12-15,0,0,,False,False
 3133602,Svi Mykhailiuk,UTA,2026-12-14,0,0,,False,False
 3133603,Kelly Oubre Jr.,IND,2026-12-13,0,0,,False,False
 3133626,Kenrich Williams,OKC,2026-12-13,0,0,,False,False
@@ -53,7 +53,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 3136195,Karl-Anthony Towns,NYK,2026-12-14,0,0,,False,False
 3136196,Trey Lyles,MIN,2026-12-14,0,0,,False,False
 3138160,Caleb Martin,DAL,2026-12-14,0,0,,False,False
-3138196,Cameron Johnson,DEN,2026-12-12,0,0,,False,False
+3138196,Cameron Johnson,DEN,2026-12-15,0,0,,False,False
 3147657,Mikal Bridges,NYK,2026-12-14,0,0,,False,False
 3149673,Pascal Siakam,IND,2026-12-13,0,0,,False,False
 3150844,Moritz Wagner,BKN,2026-11-25,8,8,,False,False
@@ -72,7 +72,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 3934672,Jalen Brunson,NYK,2026-12-14,0,0,,False,False
 3934719,OG Anunoby,NYK,2026-12-14,0,0,,False,False
 3936099,Derrick Jones Jr.,LAC,2026-12-13,0,0,,False,False
-3936299,Jamal Murray,DEN,2026-12-12,0,0,,False,False
+3936299,Jamal Murray,DEN,2026-12-15,0,0,,False,False
 3945274,Luka Doncic,LAL,2026-12-06,2,2,,False,False
 4017837,Ivica Zubac,IND,2026-12-13,0,0,,False,False
 4065648,Jayson Tatum,BOS,2026-12-13,1,1,,False,False
@@ -81,7 +81,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 4065733,Ty Jerome,MEM,2026-12-05,3,3,,False,False
 4065778,Max Strus,LAC,2026-12-13,0,0,,False,False
 4065804,Sam Hauser,BOS,2026-12-14,0,0,,False,False
-4066211,Robert Williams III,POR,2026-12-12,0,0,,False,False
+4066211,Robert Williams III,POR,2026-12-15,0,0,,False,False
 4066218,Grant Williams,CHA,2026-12-14,0,0,,False,False
 4066259,De'Aaron Fox,SAS,2026-12-08,2,2,,False,False
 4066261,Bam Adebayo,MIA,2026-12-14,0,0,,False,False
@@ -117,7 +117,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 4278580,Sandro Mamukelashvili,LAL,2026-12-14,0,0,,False,False
 4278585,Collin Gillespie,PHX,2026-12-14,0,0,,False,False
 4278594,Naji Marshall,DAL,2026-12-14,0,0,,False,False
-4279888,Ja Morant,POR,2026-12-12,0,0,,False,False
+4279888,Ja Morant,POR,2026-12-15,0,0,,False,False
 4348700,Goga Bitadze,ORL,2026-12-14,0,0,,False,False
 4351851,Anfernee Simons,PHI,2026-12-14,0,0,,False,False
 4351852,Mitchell Robinson,BOS,2026-12-13,1,1,,False,False
@@ -156,8 +156,8 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 4431679,Precious Achiuwa,SAC,2026-12-13,0,0,,False,False
 4431680,Onyeka Okongwu,ATL,2026-12-14,0,0,,False,False
 4431687,Patrick Williams,CHI,2026-12-14,0,0,,False,False
-4431736,Toumani Camara,POR,2026-12-12,0,0,,False,False
-4431767,Christian Braun,DEN,2026-12-12,0,0,,False,False
+4431736,Toumani Camara,POR,2026-12-15,0,0,,False,False
+4431767,Christian Braun,DEN,2026-12-15,0,0,,False,False
 4431785,Scotty Pippen Jr.,MEM,2026-12-14,0,0,,False,False
 4431823,Miles McBride,NYK,2026-12-10,2,2,,False,False
 4431893,Jamison Battle,TOR,2026-12-14,0,0,,False,False
@@ -165,7 +165,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 4432165,Jalen Suggs,ORL,2026-12-14,0,0,,False,False
 4432166,Cade Cunningham,DET,2026-11-22,9,9,RIGHT KNEE SORENESS,True,False
 4432170,Isaiah Jackson,LAC,2026-12-13,0,0,,False,False
-4432181,Julian Strawther,DEN,2026-12-12,0,0,,False,False
+4432181,Julian Strawther,DEN,2026-12-15,0,0,,False,False
 4432185,Micah Peavy,OKC,2026-12-10,1,1,,False,False
 4432194,Day'Ron Sharpe,BKN,2026-12-14,0,0,,False,False
 4432241,Jamal Shead,TOR,2026-12-14,0,0,,False,False
@@ -197,7 +197,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 4576086,Bryce McGowens,NOP,2026-12-14,0,0,,False,False
 4576087,Peyton Watson,CLE,2026-12-15,0,0,,False,False
 4591725,Ryan Rollins,MIL,2026-12-14,0,0,,False,False
-4592427,Spencer Jones,DEN,2026-11-29,5,5,,False,False
+4592427,Spencer Jones,DEN,2026-11-29,6,6,,False,False
 4592479,Julian Champagnie,SAS,2026-12-15,0,0,,False,False
 4592492,Bones Hyland,MIN,2026-12-14,0,0,,False,False
 4592691,Jake LaRavia,LAL,2026-12-14,0,0,,False,False
@@ -211,8 +211,8 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 4601023,Oso Ighodaro,PHX,2026-12-14,0,0,,False,False
 4601025,Pelle Larsson,MIA,2026-12-14,0,0,,False,False
 4602025,Sion James,CHA,2026-12-14,0,0,,False,False
-4683021,Deni Avdija,POR,2026-12-12,0,0,,False,False
-4683678,Scoot Henderson,POR,2026-12-12,0,0,,False,False
+4683021,Deni Avdija,POR,2026-12-15,0,0,,False,False
+4683678,Scoot Henderson,POR,2026-12-15,0,0,,False,False
 4683692,Cason Wallace,OKC,2026-10-25,22,22,,False,False
 4683747,Jaylon Tyson,CLE,2026-12-15,0,0,,False,False
 4683750,Jordan Hawkins,CHI,2026-12-13,1,1,,False,False
@@ -223,7 +223,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 4684740,Amen Thompson,HOU,2026-12-14,0,0,,False,False
 4684742,Ausar Thompson,DET,2026-12-14,0,0,,False,False
 4684806,Taylor Hendricks,MEM,2026-12-14,0,0,,False,False
-4698719,Trevon Brazile,DEN,2026-12-12,0,0,,False,False
+4698719,Trevon Brazile,DEN,2026-12-15,0,0,,False,False
 4701230,Jalen Johnson,ATL,2026-12-12,1,1,,False,False
 4702177,Keon Ellis,BKN,2026-12-14,0,0,,False,False
 4702352,Kobe Sanders,LAC,2026-12-13,0,0,,False,False
@@ -261,7 +261,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 5041955,Darryn Peterson,UTA,2026-12-14,0,0,,False,False
 5060701,Christian Anderson,CHA,2026-12-14,0,0,,False,False
 5061589,Yves Missi,NOP,2026-12-14,0,0,,False,False
-5081727,Sidy Cissoko,POR,2026-12-12,0,0,,False,False
+5081727,Sidy Cissoko,POR,2026-12-15,0,0,,False,False
 5082206,Brayden Burries,MIL,2026-12-14,0,0,,False,False
 5093267,Collin Murray-Boyles,TOR,2026-12-10,2,2,LEFT SHIN CONTUSION,True,False
 5095151,Caleb Wilson,CHI,2026-11-11,15,15,,False,False
@@ -269,7 +269,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,LAST_PLAYED,GAMES_MISSED,MISSED_THIS_SEA
 5104155,Bilal Coulibaly,WAS,2026-12-14,0,0,,False,False
 5104157,Victor Wembanyama,SAS,2026-12-15,0,0,,False,False
 5105550,GG Jackson,MEM,2026-11-14,14,14,,False,False
-5105565,Donovan Clingan,POR,2026-12-12,0,0,,False,False
+5105565,Donovan Clingan,POR,2026-12-15,0,0,,False,False
 5105623,Kel'el Ware,MIL,2026-12-14,0,0,,False,False
 5105800,Josh Dix,OKC,2026-11-28,5,5,COACH'S DECISION,False,True
 5105839,Brice Sensabaugh,UTA,2026-12-14,0,0,,False,False
