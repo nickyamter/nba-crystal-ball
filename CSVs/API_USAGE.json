@@ -1,18 +1,24 @@
 {
   "odds": {
-    "months": {},
-    "remaining": 500,
-    "checked_at": "2026-12-13T22:47:50-05:00",
+    "months": {
+      "2026-12": {
+        "credits": 39,
+        "requests": 13
+      }
+    },
+    "remaining": 461,
+    "checked_at": "2026-12-16T16:06:23-05:00",
     "today": {
-      "date": "2026-12-13",
-      "events": 0,
-      "allowed": 0,
-      "pulled": 0,
-      "assists_games": 0,
-      "credits": 0,
-      "note": "no games today",
+      "date": "2026-12-16",
+      "events": 13,
+      "allowed": 13,
+      "pulled": 13,
+      "assists_games": 13,
+      "credits": 39,
+      "note": "ok",
       "final": true
-    }
+    },
+    "last_pull_date": "2026-12-16"
   },
   "injury": {},
   "sgo": {
@@ -232,16 +238,17 @@
     "max": 2500,
     "used": 79,
     "remaining": 2421,
-    "checked_at": "2026-12-16T02:42:41-05:00"
+    "checked_at": "2026-12-16T16:06:23-05:00"
   },
   "lines_today": {
     "date": "2026-12-16",
-    "source": "sgo",
-    "ok": true,
     "events": 13,
-    "pulled": 4,
-    "credits": 13,
-    "note": "some games have no lines yet",
-    "final": false
+    "allowed": 13,
+    "pulled": 13,
+    "assists_games": 13,
+    "credits": 39,
+    "note": "ok",
+    "final": true,
+    "source": "oddsapi"
   }
 }
