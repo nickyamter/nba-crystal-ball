@@ -23,11 +23,6 @@
   "injury": {},
   "sgo": {
     "days": {
-      "2026-11-02": {
-        "pulls": 1,
-        "objects": 15,
-        "complete": true
-      },
       "2026-11-04": {
         "pulls": 1,
         "objects": 14,
@@ -232,23 +227,27 @@
         "pulls": 3,
         "objects": 37,
         "complete": false
+      },
+      "2026-12-17": {
+        "pulls": 1,
+        "objects": 3,
+        "complete": true
       }
     },
     "tier": "amateur",
     "max": 2500,
-    "used": 79,
-    "remaining": 2421,
-    "checked_at": "2026-12-16T16:06:23-05:00"
+    "used": 82,
+    "remaining": 2418,
+    "checked_at": "2026-12-17T12:56:19-05:00"
   },
   "lines_today": {
-    "date": "2026-12-16",
-    "events": 13,
-    "allowed": 13,
-    "pulled": 13,
-    "assists_games": 13,
-    "credits": 39,
+    "date": "2026-12-17",
+    "source": "sgo",
+    "ok": true,
+    "events": 3,
+    "pulled": 3,
+    "credits": 3,
     "note": "ok",
-    "final": true,
-    "source": "oddsapi"
+    "final": true
   }
 }
