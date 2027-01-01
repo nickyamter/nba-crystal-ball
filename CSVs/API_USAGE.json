@@ -23,11 +23,6 @@
   "injury": {},
   "sgo": {
     "days": {
-      "2026-11-17": {
-        "pulls": 1,
-        "objects": 5,
-        "complete": true
-      },
       "2026-11-18": {
         "pulls": 1,
         "objects": 12,
@@ -232,21 +227,26 @@
         "pulls": 1,
         "objects": 8,
         "complete": true
+      },
+      "2027-01-01": {
+        "pulls": 1,
+        "objects": 6,
+        "complete": true
       }
     },
     "tier": "amateur",
     "max": 2500,
-    "used": 193,
-    "remaining": 2307,
-    "checked_at": "2026-12-31T14:53:09-05:00"
+    "used": 199,
+    "remaining": 2301,
+    "checked_at": "2027-01-01T14:54:21-05:00"
   },
   "lines_today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "sgo",
     "ok": true,
-    "events": 8,
-    "pulled": 8,
-    "credits": 8,
+    "events": 6,
+    "pulled": 6,
+    "credits": 6,
     "note": "ok",
     "final": true
   }
