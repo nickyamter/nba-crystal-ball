@@ -1,131 +1,132 @@
 snapshot_date,team_name,team_abbr,player_name,status,fantasy_status_abbr,injury_type,injury_location,injury_detail,injury_side,return_date,report_date_est
-2027-01-01,Atlanta Hawks,ATL,Jock Landale,Day-To-Day,GTD,Knee,Leg,Inflammation,Left,2027-01-02,2026-12-31
-2027-01-01,Atlanta Hawks,ATL,Mouhamed Gueye,Out,OUT,Foot,Leg,Fracture,Left,2027-01-11,2026-12-28
-2027-01-01,Atlanta Hawks,ATL,Aaron Wiggins,Out,OUT,Achilles,Leg,Tendinitis,Left,2027-01-07,2026-12-28
-2027-01-01,Atlanta Hawks,ATL,Jalen Johnson,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-07,2026-12-28
-2027-01-01,Atlanta Hawks,ATL,Asa Newell,Out,OUT,Toe,Leg,,Left,2027-03-17,2026-11-17
-2027-01-01,Atlanta Hawks,ATL,Henri Veesaar,Out,OFS,Knee,Leg,,Right,2027-07-01,2026-09-21
-2027-01-01,Boston Celtics,BOS,Devin Carter,Out,OUT,Wrist,Arm,Sprain,Right,2027-01-02,2027-01-01
-2027-01-01,Boston Celtics,BOS,Mitchell Robinson,Out,OUT,Rest,Other,,,2027-01-02,2027-01-01
-2027-01-01,Boston Celtics,BOS,Jayson Tatum,Out,OUT,Rest,Other,,,2027-01-02,2027-01-01
-2027-01-01,Brooklyn Nets,BKN,Nolan Traore,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-27,2026-11-23
-2027-01-01,Charlotte Hornets,CHA,Grant Williams,Day-To-Day,GTD,Personal,Other,,,2027-01-02,2026-12-31
-2027-01-01,Charlotte Hornets,CHA,Kon Knueppel,Out,OUT,Hamstring,Leg,Strain,Left,2027-01-07,2026-12-29
-2027-01-01,Charlotte Hornets,CHA,Coby White,Out,OUT,Groin,Groin,Strain,Left,2027-01-07,2026-12-29
-2027-01-01,Chicago Bulls,CHI,Tobe Awaka,Day-To-Day,GTD,Shoulder,Arm,Sprain,Right,2027-01-01,2026-12-31
-2027-01-01,Chicago Bulls,CHI,Jalen Smith,Out,OUT,Calf,Leg,Strain,Left,2027-01-04,2026-12-26
-2027-01-01,Cleveland Cavaliers,CLE,Ernest Udeh Jr.,Day-To-Day,GTD,Personal,Other,,,2027-01-02,2027-01-01
-2027-01-01,Cleveland Cavaliers,CLE,Jaylon Tyson,Out,GTD,Ankle,Leg,,Right,2027-01-07,2026-12-30
-2027-01-01,Cleveland Cavaliers,CLE,Nae'Qwan Tomlin,Out,OUT,Back,Torso,,,2027-01-06,2026-12-14
-2027-01-01,Dallas Mavericks,DAL,Tobi Lawal,Out,OUT,Ankle,Leg,Pinched Nerve,Right,2027-01-02,2026-12-31
-2027-01-01,Dallas Mavericks,DAL,Cooper Flagg,Day-To-Day,GTD,Arm,Arm,Strain,Right,2027-01-01,2026-12-31
-2027-01-01,Dallas Mavericks,DAL,Caleb Martin,Day-To-Day,GTD,Ankle,Leg,,,2027-01-01,2026-12-31
-2027-01-01,Dallas Mavericks,DAL,Daniel Gafford,Day-To-Day,GTD,Knee,Leg,,,2027-01-01,2026-12-31
-2027-01-01,Dallas Mavericks,DAL,Kyrie Irving,Out,OUT,Knee,Leg,Not Specified,Left,2027-01-02,2026-12-31
-2027-01-01,Dallas Mavericks,DAL,Dereck Lively II,Out,OUT,Foot,Leg,Surgery,Right,2027-01-04,2026-12-31
-2027-01-01,Dallas Mavericks,DAL,P.J. Washington,Out,OUT,Finger,Arm,Sprain,Left,2027-01-04,2026-12-28
-2027-01-01,Dallas Mavericks,DAL,Jett Howard,Out,OUT,Knee,Leg,Sprain,Right,2027-01-04,2026-12-23
-2027-01-01,Denver Nuggets,DEN,Derrick Jones Jr.,Day-To-Day,GTD,Groin,Groin,Strain,Right,2027-01-02,2027-01-01
-2027-01-01,Denver Nuggets,DEN,Rui Hachimura,Out,GTD,Illness,Other,,,2027-01-02,2026-12-30
-2027-01-01,Denver Nuggets,DEN,Trevon Brazile,Out,OUT,Thumb,Arm,Sprain,Right,2027-01-05,2026-12-28
-2027-01-01,Denver Nuggets,DEN,Spencer Jones,Out,OUT,Thumb,Arm,Sprain,Left,2027-01-05,2026-12-28
-2027-01-01,Detroit Pistons,DET,Ugonna Onyenso,Day-To-Day,GTD,Knee,Leg,,,2027-01-02,2026-12-30
-2027-01-01,Detroit Pistons,DET,John Collins,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-05,2026-12-29
-2027-01-01,Detroit Pistons,DET,Taurean Prince,Out,OUT,Knee,Leg,Surgery,Right,2027-01-05,2026-12-27
-2027-01-01,Detroit Pistons,DET,Cade Cunningham,Out,OUT,Knee,Leg,,Right,2027-01-10,2026-12-26
-2027-01-01,Golden State Warriors,GSW,Brandin Podziemski,Out,OUT,Oblique,Torso,Strain,,2027-01-15,2026-12-31
-2027-01-01,Golden State Warriors,GSW,Gary Payton II,Day-To-Day,GTD,Knee,Leg,,,2027-01-02,2026-12-31
-2027-01-01,Golden State Warriors,GSW,Stephen Curry,Day-To-Day,GTD,Knee,Leg,Bruise,Right,2027-01-02,2026-12-31
-2027-01-01,Golden State Warriors,GSW,De'Anthony Melton,Out,GTD,Knee,Leg,Soreness,Left,2027-01-02,2026-12-29
-2027-01-01,Golden State Warriors,GSW,Jimmy Butler III,Out,OUT,Knee,Leg,Surgery,Right,2027-01-15,2026-12-10
-2027-01-01,Houston Rockets,HOU,Marcus Smart,Day-To-Day,GTD,Illness,Other,,,2027-01-01,2027-01-01
-2027-01-01,Houston Rockets,HOU,Tari Eason,Day-To-Day,GTD,Thigh,Leg,,Left,2027-01-01,2026-12-31
-2027-01-01,Houston Rockets,HOU,Julian Phillips,Day-To-Day,GTD,Hamstring,Leg,Strain,,2027-01-02,2026-12-30
-2027-01-01,Indiana Pacers,IND,Quenton Jackson,Out,OUT,Foot,Leg,Fracture,Left,2027-03-22,2026-12-31
-2027-01-01,Indiana Pacers,IND,Tyrese Haliburton,Out,OUT,Hamstring,Leg,Strain,Left,2027-01-09,2026-12-18
-2027-01-01,Indiana Pacers,IND,Ben Sheppard,Out,OUT,Knee,Leg,,Left,2027-01-04,2026-10-28
-2027-01-01,LA Clippers,LAC,Baba Miller,Out,OUT,Foot,Leg,,,2027-01-03,2027-01-01
-2027-01-01,LA Clippers,LAC,Darius Garland,Out,OUT,Ankle,Leg,,,2027-01-03,2027-01-01
-2027-01-01,LA Clippers,LAC,Bradley Beal,Out,OUT,Knee,Leg,Inflammation,Right,2027-01-05,2026-10-14
-2027-01-01,LA Clippers,LAC,Jordan Miller,Out,OUT,Shoulder,Arm,Surgery,Left,2027-03-02,2026-08-26
-2027-01-01,Los Angeles Lakers,LAL,Walker Kessler,Out,OUT,Illness,Other,,,2027-01-02,2026-12-31
-2027-01-01,Los Angeles Lakers,LAL,Chris Manon,Day-To-Day,GTD,Knee,Leg,,Left,2027-01-03,2026-12-31
-2027-01-01,Memphis Grizzlies,MEM,Kris Murray,Day-To-Day,GTD,Back,Torso,Soreness,,2027-01-03,2026-12-30
-2027-01-01,Memphis Grizzlies,MEM,Quinten Post,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-05,2026-12-28
-2027-01-01,Memphis Grizzlies,MEM,Karim Lopez,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-05,2026-12-21
-2027-01-01,Memphis Grizzlies,MEM,Lawson Lovering,Day-To-Day,GTD,Toe,Leg,Sprain,Right,2027-01-02,2026-12-15
-2027-01-01,Memphis Grizzlies,MEM,Ty Jerome,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-05,2026-12-10
-2027-01-01,Memphis Grizzlies,MEM,GG Jackson,Out,OUT,Foot,Leg,Surgery,Left,2027-01-18,2026-11-17
-2027-01-01,Memphis Grizzlies,MEM,Richie Saunders,Out,GTD,Knee,Leg,Surgery,Right,2027-01-02,2026-11-07
-2027-01-01,Miami Heat,MIA,Tim Hardaway Jr.,Day-To-Day,GTD,Illness,Other,,,2027-01-02,2027-01-01
-2027-01-01,Milwaukee Bucks,MIL,Ryan Rollins,Day-To-Day,GTD,Back,Torso,,,2027-01-01,2027-01-01
-2027-01-01,Milwaukee Bucks,MIL,Kyle Kuzma,Out,OUT,Abdomen,Torso,Soreness,Not Specified,2027-01-03,2027-01-01
-2027-01-01,Milwaukee Bucks,MIL,Jaime Jaquez Jr.,Out,OUT,Ankle,Leg,Inflammation,Left,2027-01-05,2026-12-28
-2027-01-01,Milwaukee Bucks,MIL,Myles Turner,Out,OUT,Knee,Leg,Sprain,Right,2027-01-12,2026-11-30
-2027-01-01,Minnesota Timberwolves,MIN,Jaylen Clark,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-05,2026-12-30
-2027-01-01,Minnesota Timberwolves,MIN,Bones Hyland,Out,GTD,Ankle,Leg,Sprain,Right,2027-01-02,2026-12-30
-2027-01-01,Minnesota Timberwolves,MIN,Jonathan Kuminga,Out,OUT,Shoulder,Arm,Sprain,Right,2027-01-27,2026-12-28
-2027-01-01,Minnesota Timberwolves,MIN,Joan Beringer,Out,OUT,Knee,Leg,Sprain,Left,2027-01-05,2026-12-28
-2027-01-01,Minnesota Timberwolves,MIN,Terrence Shannon Jr.,Out,OUT,Wrist,Arm,Bruise,Left,2027-01-05,2026-12-28
-2027-01-01,Minnesota Timberwolves,MIN,Anthony Edwards,Out,OUT,Knee,Leg,Surgery,Right,2027-01-18,2026-12-24
-2027-01-01,New Orleans Pelicans,NOP,Zion Williamson,Day-To-Day,GTD,Back,Torso,,,2027-01-02,2027-01-01
-2027-01-01,New Orleans Pelicans,NOP,Michael Porter Jr.,Day-To-Day,GTD,Illness,Other,,,2027-01-02,2027-01-01
-2027-01-01,New Orleans Pelicans,NOP,Herbert Jones,Day-To-Day,GTD,Ankle,Leg,Soreness,Right,2027-01-02,2027-01-01
-2027-01-01,New York Knicks,NYK,OG Anunoby,Day-To-Day,GTD,Toe,Leg,,,2027-01-02,2027-01-01
-2027-01-01,New York Knicks,NYK,Landry Shamet,Day-To-Day,GTD,Calf,Leg,,Right,2027-01-02,2027-01-01
-2027-01-01,New York Knicks,NYK,Jordan Clarkson,Day-To-Day,GTD,Foot,Leg,,Right,2027-01-02,2027-01-01
-2027-01-01,New York Knicks,NYK,Miles McBride,Out,OUT,Groin,Groin,,Left,2027-01-09,2026-12-30
-2027-01-01,New York Knicks,NYK,Mohamed Diawara,Out,OUT,Calf,Leg,Strain,Left,2027-01-06,2026-12-30
-2027-01-01,New York Knicks,NYK,Tyler Nickel,Day-To-Day,GTD,Hamstring,Leg,,Left,2027-01-01,2026-12-28
-2027-01-01,Oklahoma City Thunder,OKC,Chet Holmgren,Out,OUT,Knee,Leg,,Right,2027-01-07,2026-12-30
-2027-01-01,Oklahoma City Thunder,OKC,Ajay Mitchell,Out,OFS,Knee,Leg,,Left,2027-10-01,2026-12-19
-2027-01-01,Oklahoma City Thunder,OKC,Jalen Williams,Out,OUT,Leg,Leg,Fracture,Left,2027-03-02,2026-11-23
-2027-01-01,Oklahoma City Thunder,OKC,Thomas Sorber,Out,OUT,Knee,Leg,,,2027-01-31,2026-11-17
-2027-01-01,Oklahoma City Thunder,OKC,Cason Wallace,Out,OUT,Shoulder,Arm,Surgery,Left,2027-03-02,2026-10-30
-2027-01-01,Orlando Magic,ORL,Franz Wagner,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-03,2026-12-30
-2027-01-01,Orlando Magic,ORL,Noah Penda,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-12,2026-12-30
-2027-01-01,Orlando Magic,ORL,Jonathan Isaac,Out,OUT,Knee,Leg,Not Specified,Left,2027-01-05,2026-12-28
-2027-01-01,Orlando Magic,ORL,Paolo Banchero,Out,OUT,Ankle,Leg,Sprain,Right,2027-01-05,2026-12-28
-2027-01-01,Orlando Magic,ORL,Goga Bitadze,Out,OFS,Pectoral,Torso,Ruptured,Left,2027-10-01,2026-12-20
-2027-01-01,Orlando Magic,ORL,Izaiyah Nelson,Out,OUT,Ankle,Leg,Surgery,Left,2027-01-05,2026-12-10
-2027-01-01,Philadelphia 76ers,PHI,Kentavious Caldwell-Pope,Day-To-Day,GTD,Toe,Leg,Sprain,Left,2027-01-01,2026-12-31
-2027-01-01,Philadelphia 76ers,PHI,VJ Edgecombe,Day-To-Day,GTD,Back,Torso,,Not Specified,2027-01-01,2026-12-31
-2027-01-01,Philadelphia 76ers,PHI,Ariel Hukporti,Out,OFS,Achilles,Leg,Surgery,Right,2027-10-01,2026-10-06
-2027-01-01,Phoenix Suns,PHX,Dejounte Murray,Day-To-Day,GTD,Illness,Other,,,2027-01-02,2027-01-01
-2027-01-01,Phoenix Suns,PHX,Koa Peat,Out,OUT,Ankle,Leg,,Left,2027-01-07,2026-12-30
-2027-01-01,Phoenix Suns,PHX,Dillon Brooks,Out,OUT,Knee,Leg,Strain,Left,2027-01-08,2026-12-30
-2027-01-01,Phoenix Suns,PHX,Mark Williams,Out,OUT,Shoulder,Arm,Surgery,Left,2027-02-03,2026-09-11
-2027-01-01,Portland Trail Blazers,POR,Chris Youngblood,Day-To-Day,GTD,Ankle,Leg,,Right,2027-01-06,2026-12-30
-2027-01-01,Portland Trail Blazers,POR,Vit Krejci,Out,OUT,Ankle,Leg,,Left,2027-01-12,2026-11-11
-2027-01-01,Portland Trail Blazers,POR,Shaedon Sharpe,Out,OUT,Knee,Leg,Surgery,Right,2027-03-02,2026-08-24
-2027-01-01,Sacramento Kings,SAC,De'Andre Hunter,Day-To-Day,GTD,Hip,Torso,Soreness,Right,2027-01-02,2027-01-01
-2027-01-01,Sacramento Kings,SAC,Leaky Black,Out,OUT,Foot,Leg,Soreness,Left,2027-01-08,2026-12-30
-2027-01-01,Sacramento Kings,SAC,Gabe Vincent,Out,OUT,Knee,Leg,,Right,2027-01-15,2026-12-30
-2027-01-01,Sacramento Kings,SAC,Ben Simmons,Out,OFS,Achilles,Leg,Surgery,Right,2027-10-01,2026-10-21
-2027-01-01,San Antonio Spurs,SAS,Julian Champagnie,Out,OUT,Rest,Other,,,2027-01-03,2027-01-01
-2027-01-01,San Antonio Spurs,SAS,Keldon Johnson,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-06,2027-01-01
-2027-01-01,San Antonio Spurs,SAS,Stephon Castle,Out,OUT,Rest,Other,,Not Specified,2027-01-03,2027-01-01
-2027-01-01,San Antonio Spurs,SAS,Jayden Quaintance,Out,OUT,Knee,Leg,Surgery,Right,2027-01-07,2026-12-30
-2027-01-01,San Antonio Spurs,SAS,Maliq Brown,Day-To-Day,GTD,Lower Leg,Leg,,Left,2027-01-03,2026-12-22
-2027-01-01,San Antonio Spurs,SAS,De'Aaron Fox,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-06,2026-12-14
-2027-01-01,Toronto Raptors,TOR,Jakob Poeltl,Day-To-Day,GTD,Ribs,Torso,Bruise,Right,2027-01-01,2026-12-31
-2027-01-01,Toronto Raptors,TOR,Immanuel Quickley,Day-To-Day,GTD,Finger,Arm,,,2027-01-01,2026-12-31
-2027-01-01,Toronto Raptors,TOR,Scottie Barnes,Out,OUT,Knee,Leg,,Right,2027-01-05,2026-12-28
-2027-01-01,Toronto Raptors,TOR,Trayce Jackson-Davis,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-05,2026-12-27
-2027-01-01,Toronto Raptors,TOR,Kawhi Leonard,Out,OUT,Knee,Leg,Surgery,Left,2027-02-26,2026-12-17
-2027-01-01,Utah Jazz,UTA,Josh Green,Out,OUT,Ankle,Leg,Sprain,Right,2027-01-04,2026-12-31
-2027-01-01,Utah Jazz,UTA,Ace Bailey,Out,OUT,Hip,Torso,Soreness,Right,2027-01-02,2026-12-31
-2027-01-01,Utah Jazz,UTA,Jaxson Hayes,Out,OUT,Knee,Leg,Tendinitis,Left,2027-01-02,2026-12-31
-2027-01-01,Utah Jazz,UTA,Jusuf Nurkic,Out,OUT,Foot,Leg,,Right,2027-01-02,2026-12-31
-2027-01-01,Utah Jazz,UTA,Chucky Hepburn,Day-To-Day,GTD,Undisclosed,Other,,,2027-01-02,2026-12-31
-2027-01-01,Utah Jazz,UTA,Harrison Ingram,Day-To-Day,GTD,Undisclosed,Other,,,2027-01-02,2026-12-31
-2027-01-01,Utah Jazz,UTA,Darryn Peterson,Out,OUT,Groin,Groin,Strain,Right,2027-01-04,2026-12-26
-2027-01-01,Washington Wizards,WAS,Draymond Green,Out,OUT,Not Injury Related,,,,2027-01-05,2026-12-31
-2027-01-01,Washington Wizards,WAS,Tristan Vukcevic,Out,OUT,Hip,Torso,Pinched Nerve,Left,2027-01-05,2026-12-31
-2027-01-01,Washington Wizards,WAS,Kristaps Porzingis,Out,OUT,Illness,Other,,,2027-01-15,2026-12-31
-2027-01-01,Washington Wizards,WAS,Will Riley,Day-To-Day,GTD,Head,Head,,,2027-01-01,2026-12-31
-2027-01-01,Washington Wizards,WAS,Alex Sarr,Day-To-Day,GTD,Thumb,Arm,Sprain,Right,2027-01-01,2026-12-31
-2027-01-01,Washington Wizards,WAS,Kyshawn George,Out,OUT,Groin,Groin,Soreness,Right,2027-01-03,2026-12-31
-2027-01-01,Washington Wizards,WAS,Moses Moody,Out,OUT,Knee,Leg,Surgery,Left,2027-01-15,2026-12-29
-2027-01-01,Washington Wizards,WAS,Justin Champagnie,Out,OUT,Foot,Leg,Not Specified,Right,2027-02-25,2026-10-28
-2027-01-01,Washington Wizards,WAS,Jamir Watkins,Out,OUT,Knee,Leg,Surgery,Left,2027-04-02,2026-07-30
+2027-01-02,Atlanta Hawks,ATL,Corey Kispert,Out,OUT,Personal,Other,,,2027-01-04,2027-01-02
+2027-01-02,Atlanta Hawks,ATL,Jock Landale,Out,OUT,Knee,Leg,Inflammation,Left,2027-01-04,2027-01-01
+2027-01-02,Atlanta Hawks,ATL,Mouhamed Gueye,Out,OUT,Foot,Leg,Fracture,Left,2027-01-11,2026-12-28
+2027-01-02,Atlanta Hawks,ATL,Aaron Wiggins,Out,OUT,Achilles,Leg,Tendinitis,Left,2027-01-07,2026-12-28
+2027-01-02,Atlanta Hawks,ATL,Jalen Johnson,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-07,2026-12-28
+2027-01-02,Atlanta Hawks,ATL,Asa Newell,Out,OUT,Toe,Leg,,Left,2027-03-17,2026-11-17
+2027-01-02,Atlanta Hawks,ATL,Henri Veesaar,Out,OFS,Knee,Leg,,Right,2027-07-01,2026-09-21
+2027-01-02,Boston Celtics,BOS,Paul George,Day-To-Day,GTD,Arm,Arm,,Left,2027-01-02,2027-01-02
+2027-01-02,Boston Celtics,BOS,Jayson Tatum,Day-To-Day,GTD,Rest,Other,,,2027-01-02,2027-01-02
+2027-01-02,Boston Celtics,BOS,Mitchell Robinson,Day-To-Day,GTD,Rest,Other,,,2027-01-02,2027-01-02
+2027-01-02,Boston Celtics,BOS,Devin Carter,Day-To-Day,GTD,Wrist,Arm,Sprain,Right,2027-01-02,2027-01-02
+2027-01-02,Brooklyn Nets,BKN,Nolan Traore,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-27,2026-11-23
+2027-01-02,Charlotte Hornets,CHA,Ryan Kalkbrenner,Out,OUT,Thigh,Leg,Soreness,Left,2027-01-03,2027-01-02
+2027-01-02,Charlotte Hornets,CHA,Kon Knueppel,Out,OUT,Hamstring,Leg,Strain,Left,2027-01-07,2026-12-29
+2027-01-02,Charlotte Hornets,CHA,Coby White,Out,OUT,Groin,Groin,Strain,Left,2027-01-07,2026-12-29
+2027-01-02,Chicago Bulls,CHI,Josh Giddey,Day-To-Day,GTD,Back,Torso,Spasms,Right,2027-01-02,2027-01-02
+2027-01-02,Chicago Bulls,CHI,Dailyn Swain,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-04,2027-01-02
+2027-01-02,Chicago Bulls,CHI,Tobe Awaka,Day-To-Day,GTD,Shoulder,Arm,Sprain,Right,2027-01-01,2026-12-31
+2027-01-02,Chicago Bulls,CHI,Jalen Smith,Out,OUT,Calf,Leg,Strain,Left,2027-01-04,2026-12-26
+2027-01-02,Cleveland Cavaliers,CLE,Jarrett Allen,Out,OUT,Knee,Leg,,,2027-01-02,2027-01-02
+2027-01-02,Cleveland Cavaliers,CLE,Craig Porter Jr.,Out,OUT,Illness,Other,,,2027-01-03,2027-01-02
+2027-01-02,Cleveland Cavaliers,CLE,Ernest Udeh Jr.,Day-To-Day,GTD,Personal,Other,,,2027-01-02,2027-01-01
+2027-01-02,Cleveland Cavaliers,CLE,Nae'Qwan Tomlin,Out,OUT,Back,Torso,,,2027-01-06,2026-12-14
+2027-01-02,Dallas Mavericks,DAL,Daniel Gafford,Day-To-Day,GTD,Knee,Leg,Sprain,Left,2027-01-02,2027-01-02
+2027-01-02,Dallas Mavericks,DAL,Kyrie Irving,Out,GTD,Knee,Leg,Not Specified,Left,2027-01-02,2027-01-02
+2027-01-02,Dallas Mavericks,DAL,Caleb Martin,Day-To-Day,GTD,Ankle,Leg,Bruise,Left,2027-01-02,2027-01-02
+2027-01-02,Dallas Mavericks,DAL,Cooper Flagg,Day-To-Day,GTD,Arm,Arm,Strain,Right,2027-01-02,2027-01-02
+2027-01-02,Dallas Mavericks,DAL,Tobi Lawal,Out,OUT,Ankle,Leg,Pinched Nerve,Right,2027-01-04,2026-12-31
+2027-01-02,Dallas Mavericks,DAL,Dereck Lively II,Out,OUT,Foot,Leg,Surgery,Right,2027-01-04,2026-12-31
+2027-01-02,Dallas Mavericks,DAL,P.J. Washington,Out,OUT,Finger,Arm,Sprain,Left,2027-01-04,2026-12-28
+2027-01-02,Dallas Mavericks,DAL,Jett Howard,Out,OUT,Knee,Leg,Sprain,Right,2027-01-04,2026-12-23
+2027-01-02,Denver Nuggets,DEN,Kris Dunn,Suspension,OUT,Suspension,Other,,,2027-01-03,2027-01-01
+2027-01-02,Denver Nuggets,DEN,Derrick Jones Jr.,Out,OUT,Groin,Groin,Strain,Right,2027-01-03,2027-01-01
+2027-01-02,Denver Nuggets,DEN,Rui Hachimura,Out,OUT,Illness,Other,,,2027-01-03,2027-01-01
+2027-01-02,Denver Nuggets,DEN,Spencer Jones,Out,OUT,Thumb,Arm,Sprain,Left,2027-01-05,2026-12-28
+2027-01-02,Detroit Pistons,DET,Paul Reed,Day-To-Day,GTD,Head,Head,,Not Specified,2027-01-03,2027-01-01
+2027-01-02,Detroit Pistons,DET,Ugonna Onyenso,Day-To-Day,GTD,Knee,Leg,,,2027-01-02,2026-12-30
+2027-01-02,Detroit Pistons,DET,John Collins,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-05,2026-12-29
+2027-01-02,Detroit Pistons,DET,Taurean Prince,Out,OUT,Knee,Leg,Surgery,Right,2027-01-05,2026-12-27
+2027-01-02,Detroit Pistons,DET,Cade Cunningham,Out,OUT,Knee,Leg,,Right,2027-01-10,2026-12-26
+2027-01-02,Golden State Warriors,GSW,De'Anthony Melton,Out,OUT,Knee,Leg,,Left,2027-01-06,2027-01-01
+2027-01-02,Golden State Warriors,GSW,Gary Payton II,Out,OUT,Knee,Leg,,Left,2027-01-06,2027-01-01
+2027-01-02,Golden State Warriors,GSW,Stephen Curry,Day-To-Day,GTD,Knee,Leg,Bruise,Right,2027-01-02,2027-01-01
+2027-01-02,Golden State Warriors,GSW,Brandin Podziemski,Out,OUT,Oblique,Torso,Strain,,2027-01-15,2026-12-31
+2027-01-02,Golden State Warriors,GSW,Jimmy Butler III,Out,OUT,Knee,Leg,Surgery,Right,2027-01-15,2026-12-10
+2027-01-02,Houston Rockets,HOU,Marcus Smart,Day-To-Day,GTD,Illness,Other,,,2027-01-03,2027-01-02
+2027-01-02,Houston Rockets,HOU,Julian Phillips,Day-To-Day,GTD,Hamstring,Leg,Strain,,2027-01-02,2026-12-30
+2027-01-02,Indiana Pacers,IND,Quenton Jackson,Out,OUT,Foot,Leg,Fracture,Left,2027-03-22,2026-12-31
+2027-01-02,Indiana Pacers,IND,Tyrese Haliburton,Out,OUT,Hamstring,Leg,Strain,Left,2027-01-09,2026-12-18
+2027-01-02,Indiana Pacers,IND,Ben Sheppard,Out,OUT,Knee,Leg,,Left,2027-01-04,2026-10-28
+2027-01-02,LA Clippers,LAC,Jalen Pickett,Day-To-Day,GTD,Calf,Leg,Bruise,Left,2027-01-03,2027-01-02
+2027-01-02,LA Clippers,LAC,Baba Miller,Day-To-Day,GTD,Foot,Leg,,,2027-01-03,2027-01-02
+2027-01-02,LA Clippers,LAC,Darius Garland,Out,GTD,Ankle,Leg,,,2027-01-03,2027-01-01
+2027-01-02,LA Clippers,LAC,Bradley Beal,Out,OUT,Knee,Leg,Inflammation,Right,2027-01-05,2026-10-14
+2027-01-02,LA Clippers,LAC,Jordan Miller,Out,OUT,Shoulder,Arm,Surgery,Left,2027-03-02,2026-08-26
+2027-01-02,Los Angeles Lakers,LAL,Walker Kessler,Day-To-Day,GTD,Illness,Other,,,2027-01-02,2027-01-01
+2027-01-02,Los Angeles Lakers,LAL,Chris Manon,Day-To-Day,GTD,Knee,Leg,,Left,2027-01-03,2026-12-31
+2027-01-02,Memphis Grizzlies,MEM,Karim Lopez,Out,OFS,Hamstring,Leg,Strain,Right,2027-07-01,2027-01-01
+2027-01-02,Memphis Grizzlies,MEM,Kris Murray,Day-To-Day,GTD,Back,Torso,Soreness,,2027-01-03,2026-12-30
+2027-01-02,Memphis Grizzlies,MEM,Quinten Post,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-05,2026-12-28
+2027-01-02,Memphis Grizzlies,MEM,Lawson Lovering,Day-To-Day,GTD,Toe,Leg,Sprain,Right,2027-01-02,2026-12-15
+2027-01-02,Memphis Grizzlies,MEM,Ty Jerome,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-05,2026-12-10
+2027-01-02,Memphis Grizzlies,MEM,GG Jackson,Out,OUT,Foot,Leg,Surgery,Left,2027-01-18,2026-11-17
+2027-01-02,Memphis Grizzlies,MEM,Richie Saunders,Out,GTD,Knee,Leg,Surgery,Right,2027-01-02,2026-11-07
+2027-01-02,Miami Heat,MIA,Pelle Larsson,Day-To-Day,GTD,Ankle,Leg,Soreness,Left,2027-01-02,2027-01-01
+2027-01-02,Miami Heat,MIA,Tim Hardaway Jr.,Day-To-Day,GTD,Illness,Other,,,2027-01-02,2027-01-01
+2027-01-02,Milwaukee Bucks,MIL,Ryan Rollins,Out,GTD,Back,Torso,,,2027-01-03,2027-01-01
+2027-01-02,Milwaukee Bucks,MIL,Kyle Kuzma,Out,GTD,Abdomen,Torso,Soreness,Not Specified,2027-01-03,2027-01-01
+2027-01-02,Milwaukee Bucks,MIL,Jaime Jaquez Jr.,Out,OUT,Ankle,Leg,Inflammation,Left,2027-01-05,2026-12-28
+2027-01-02,Milwaukee Bucks,MIL,Myles Turner,Out,OUT,Knee,Leg,Sprain,Right,2027-01-12,2026-11-30
+2027-01-02,Minnesota Timberwolves,MIN,Terrence Shannon Jr.,Out,GTD,Wrist,Arm,Bruise,Left,2027-01-02,2027-01-01
+2027-01-02,Minnesota Timberwolves,MIN,Bones Hyland,Out,OUT,Ankle,Leg,Sprain,Right,2027-01-05,2027-01-01
+2027-01-02,Minnesota Timberwolves,MIN,Jaylen Clark,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-05,2026-12-30
+2027-01-02,Minnesota Timberwolves,MIN,Jonathan Kuminga,Out,OUT,Shoulder,Arm,Sprain,Right,2027-01-27,2026-12-28
+2027-01-02,Minnesota Timberwolves,MIN,Joan Beringer,Out,OUT,Knee,Leg,Sprain,Left,2027-01-05,2026-12-28
+2027-01-02,Minnesota Timberwolves,MIN,Anthony Edwards,Out,OUT,Knee,Leg,Surgery,Right,2027-01-18,2026-12-24
+2027-01-02,New York Knicks,NYK,Landry Shamet,Day-To-Day,GTD,Shoulder,Arm,Soreness,Right,2027-01-02,2027-01-01
+2027-01-02,New York Knicks,NYK,Jordan Clarkson,Out,OUT,Foot,Leg,,Right,2027-01-04,2027-01-01
+2027-01-02,New York Knicks,NYK,OG Anunoby,Day-To-Day,GTD,Toe,Leg,,,2027-01-02,2027-01-01
+2027-01-02,New York Knicks,NYK,Miles McBride,Out,OUT,Groin,Groin,,Left,2027-01-09,2026-12-30
+2027-01-02,New York Knicks,NYK,Mohamed Diawara,Out,OUT,Calf,Leg,Strain,Left,2027-01-06,2026-12-30
+2027-01-02,New York Knicks,NYK,Tyler Nickel,Day-To-Day,GTD,Hamstring,Leg,,Left,2027-01-03,2026-12-28
+2027-01-02,Oklahoma City Thunder,OKC,Chet Holmgren,Out,OUT,Knee,Leg,,Right,2027-01-07,2026-12-30
+2027-01-02,Oklahoma City Thunder,OKC,Ajay Mitchell,Out,OFS,Knee,Leg,,Left,2027-10-01,2026-12-19
+2027-01-02,Oklahoma City Thunder,OKC,Jalen Williams,Out,OUT,Leg,Leg,Fracture,Left,2027-03-02,2026-11-23
+2027-01-02,Oklahoma City Thunder,OKC,Thomas Sorber,Out,OUT,Knee,Leg,,,2027-01-31,2026-11-17
+2027-01-02,Oklahoma City Thunder,OKC,Cason Wallace,Out,OUT,Shoulder,Arm,Surgery,Left,2027-03-02,2026-10-30
+2027-01-02,Orlando Magic,ORL,Franz Wagner,Out,GTD,Ankle,Leg,Sprain,Left,2027-01-03,2026-12-30
+2027-01-02,Orlando Magic,ORL,Noah Penda,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-12,2026-12-30
+2027-01-02,Orlando Magic,ORL,Jonathan Isaac,Out,OUT,Knee,Leg,Not Specified,Left,2027-01-05,2026-12-28
+2027-01-02,Orlando Magic,ORL,Paolo Banchero,Out,OUT,Ankle,Leg,Sprain,Right,2027-01-05,2026-12-28
+2027-01-02,Orlando Magic,ORL,Goga Bitadze,Out,OFS,Pectoral,Torso,Ruptured,Left,2027-10-01,2026-12-20
+2027-01-02,Orlando Magic,ORL,Izaiyah Nelson,Out,OUT,Ankle,Leg,Surgery,Left,2027-01-05,2026-12-10
+2027-01-02,Philadelphia 76ers,PHI,VJ Edgecombe,Day-To-Day,GTD,Back,Torso,,Not Specified,2027-01-04,2027-01-02
+2027-01-02,Philadelphia 76ers,PHI,Kentavious Caldwell-Pope,Day-To-Day,GTD,Toe,Leg,Sprain,Left,2027-01-04,2027-01-02
+2027-01-02,Philadelphia 76ers,PHI,Ariel Hukporti,Out,OFS,Achilles,Leg,Surgery,Right,2027-10-01,2026-10-06
+2027-01-02,Phoenix Suns,PHX,Koa Peat,Out,OUT,Ankle,Leg,,Left,2027-01-07,2026-12-30
+2027-01-02,Phoenix Suns,PHX,Dillon Brooks,Out,OUT,Knee,Leg,Strain,Left,2027-01-08,2026-12-30
+2027-01-02,Phoenix Suns,PHX,Mark Williams,Out,OUT,Shoulder,Arm,Surgery,Left,2027-02-03,2026-09-11
+2027-01-02,Portland Trail Blazers,POR,Ja Morant,Day-To-Day,GTD,Illness,Other,,,2027-01-02,2027-01-01
+2027-01-02,Portland Trail Blazers,POR,Chris Youngblood,Day-To-Day,GTD,Ankle,Leg,,Right,2027-01-06,2026-12-30
+2027-01-02,Portland Trail Blazers,POR,Vit Krejci,Out,OUT,Ankle,Leg,,Left,2027-01-12,2026-11-11
+2027-01-02,Portland Trail Blazers,POR,Shaedon Sharpe,Out,OUT,Knee,Leg,Surgery,Right,2027-03-02,2026-08-24
+2027-01-02,Sacramento Kings,SAC,De'Andre Hunter,Day-To-Day,GTD,Hip,Torso,Soreness,Right,2027-01-02,2027-01-01
+2027-01-02,Sacramento Kings,SAC,Leaky Black,Out,OUT,Foot,Leg,Soreness,Left,2027-01-08,2026-12-30
+2027-01-02,Sacramento Kings,SAC,Gabe Vincent,Out,OUT,Knee,Leg,,Right,2027-01-15,2026-12-30
+2027-01-02,Sacramento Kings,SAC,Ben Simmons,Out,OFS,Achilles,Leg,Surgery,Right,2027-10-01,2026-10-21
+2027-01-02,San Antonio Spurs,SAS,Julian Champagnie,Day-To-Day,GTD,Rest,Other,,,2027-01-03,2027-01-01
+2027-01-02,San Antonio Spurs,SAS,Stephon Castle,Day-To-Day,GTD,Rest,Other,,Not Specified,2027-01-03,2027-01-01
+2027-01-02,San Antonio Spurs,SAS,Keldon Johnson,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-06,2027-01-01
+2027-01-02,San Antonio Spurs,SAS,Jayden Quaintance,Out,OUT,Knee,Leg,Surgery,Right,2027-01-07,2026-12-30
+2027-01-02,San Antonio Spurs,SAS,Maliq Brown,Day-To-Day,GTD,Lower Leg,Leg,,Left,2027-01-03,2026-12-22
+2027-01-02,San Antonio Spurs,SAS,De'Aaron Fox,Out,OUT,Hamstring,Leg,Strain,Right,2027-01-06,2026-12-14
+2027-01-02,Toronto Raptors,TOR,Jakob Poeltl,Day-To-Day,GTD,Ribs,Torso,Bruise,Right,2027-01-03,2027-01-02
+2027-01-02,Toronto Raptors,TOR,Scottie Barnes,Out,OUT,Knee,Leg,,Right,2027-01-05,2026-12-28
+2027-01-02,Toronto Raptors,TOR,Trayce Jackson-Davis,Out,OUT,Ankle,Leg,Sprain,Left,2027-01-05,2026-12-27
+2027-01-02,Toronto Raptors,TOR,Kawhi Leonard,Out,OUT,Knee,Leg,Surgery,Left,2027-02-26,2026-12-17
+2027-01-02,Utah Jazz,UTA,Jaxson Hayes,Day-To-Day,GTD,Knee,Leg,Tendinitis,Left,2027-01-02,2027-01-02
+2027-01-02,Utah Jazz,UTA,Ace Bailey,Day-To-Day,GTD,Hip,Torso,Soreness,Right,2027-01-02,2027-01-02
+2027-01-02,Utah Jazz,UTA,Josh Green,Out,OUT,Ankle,Leg,Sprain,Right,2027-01-04,2026-12-31
+2027-01-02,Utah Jazz,UTA,Jusuf Nurkic,Out,GTD,Foot,Leg,,Right,2027-01-02,2026-12-31
+2027-01-02,Utah Jazz,UTA,Chucky Hepburn,Day-To-Day,GTD,Undisclosed,Other,,,2027-01-02,2026-12-31
+2027-01-02,Utah Jazz,UTA,Harrison Ingram,Day-To-Day,GTD,Undisclosed,Other,,,2027-01-02,2026-12-31
+2027-01-02,Utah Jazz,UTA,Darryn Peterson,Out,OUT,Groin,Groin,Strain,Right,2027-01-04,2026-12-26
+2027-01-02,Washington Wizards,WAS,Will Riley,Day-To-Day,GTD,Head,Head,,,2027-01-03,2027-01-01
+2027-01-02,Washington Wizards,WAS,Draymond Green,Out,OUT,Not Injury Related,,Not Specified,Not Specified,2027-01-05,2026-12-31
+2027-01-02,Washington Wizards,WAS,Kristaps Porzingis,Out,OUT,Illness,Other,,,2027-01-15,2026-12-31
+2027-01-02,Washington Wizards,WAS,Kyshawn George,Out,GTD,Groin,Groin,Soreness,Right,2027-01-03,2026-12-31
+2027-01-02,Washington Wizards,WAS,Moses Moody,Out,OUT,Knee,Leg,Surgery,Left,2027-01-15,2026-12-29
+2027-01-02,Washington Wizards,WAS,Justin Champagnie,Out,OUT,Foot,Leg,Not Specified,Right,2027-02-25,2026-10-28
+2027-01-02,Washington Wizards,WAS,Jamir Watkins,Out,OUT,Knee,Leg,Surgery,Left,2027-04-02,2026-07-30
